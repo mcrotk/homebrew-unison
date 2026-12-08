@@ -27,4 +27,4 @@ Please report problems with the formula itself, such as an installation that fai
 
 ## License
 
-The formula is released under the BSD 2-Clause License; see [LICENSE](LICENSE) for the full text. It's based on Homebrew's own unison formula, whose copyright notice the license keeps. Unison+mcrotk itself, the program the formula installs, is released under the GNU General Public License, version 3, as described in [the fork's README](https://github.com/mcrotk/unison#license).
+The formula is released under the BSD 2-Clause License; see [LICENSE](LICENSE) for the full text. It's based on Homebrew's own `unison` formula, whose copyright notice the license keeps. Unison+mcrotk itself, the program the formula installs, is released under the GNU General Public License, version 3, as described in [the fork's README](https://github.com/mcrotk/unison#license).
